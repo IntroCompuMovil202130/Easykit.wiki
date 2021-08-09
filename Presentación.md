@@ -3,7 +3,7 @@
 Integrantes: 
 * Cristian Javier Da Cámara
 Biografía: Venezolano Estudiante de ingeniería en sistemas, 8.º semestre, 24 años. 
-<img width='300px' height = '600px' src="https://imgur.com/gYefLTa">
+<img width='300px' height = '600px' src="https://i.imgur.com/gYefLTa.png">
 
 * Juan Pablo Ortiz
 Biografía: Colombiano Estudiante de ingeniería en sistemas, 8.º semestre, 21 años. 
