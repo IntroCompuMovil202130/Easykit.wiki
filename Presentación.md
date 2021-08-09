@@ -5,6 +5,7 @@ Integrantes:
 Biografía: Venezolano Estudiante de ingeniería en sistemas, 8.º semestre, 24 años. 
 
 * Juan Pablo Ortiz
+<img src="https://imgur.com/dRjPDYd">
 * Juan Sebastián Ruiz
 * David Castillo
 * Camilo Sandoval
