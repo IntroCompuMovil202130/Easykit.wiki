@@ -6,6 +6,7 @@ Biografía: Venezolano Estudiante de ingeniería en sistemas, 8.º semestre, 24 
 
 * Juan Pablo Ortiz
 <img src="https://imgur.com/dRjPDYd.png">
+
 * Juan Sebastián Ruiz
 * David Castillo
 * Camilo Sandoval
