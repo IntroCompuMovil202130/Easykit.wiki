@@ -1,0 +1,10 @@
+### Nombre del grupo: NullPointer
+### Nombre del proyecto: EasyKit
+Integrantes: 
+* Cristian Javier Da Cámara
+Biografía: Venezolano Estudiante de ingeniería en sistemas, 8.º semestre, 24 años. 
+
+* Juan Pablo Ortiz
+* Juan Sebastián Ruiz
+* David Castillo
+* Camilo Sandoval
