@@ -10,6 +10,8 @@ Biografía: Colombiano Estudiante de ingeniería en sistemas, 8.º semestre, 21 
 <img src="https://imgur.com/dRjPDYd.png">
 
 * Juan Sebastián Ruiz
+<img src="https://i.imgur.com/IuM5KkJ.jpg">
+### Biografía: Estudiante colombiano de ingeniería de sistemas, 8.º semestre, 23 años. _**Tu mejor opción para todo.**_
 * David Castillo
 * Camilo Sandoval
 Biografía: Estudiante colombiano de ingeniería en sistemas, 8.º semestre, 19 años, futuro balón de oro.
