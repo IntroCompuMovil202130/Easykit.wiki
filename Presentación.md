@@ -13,4 +13,4 @@ Biografía: Colombiano Estudiante de ingeniería en sistemas, 8.º semestre, 21 
 * David Castillo
 * Camilo Sandoval
 Biografía: xd
-<img src="https://imgur.com/0ZKomMt)">
+<img src="https://i.imgur.com/0ZKomMt.png">
