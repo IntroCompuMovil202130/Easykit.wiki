@@ -14,6 +14,7 @@ Biografía: Colombiano Estudiante de ingeniería en sistemas, 8.º semestre, 21 
 ### Biografía: Estudiante colombiano de ingeniería de sistemas, 8.º semestre, 23 años. _**Tu mejor opción para todo.**_
 * David Castillo
 <img src="https://i.imgur.com/FWyla38.jpg">
+Biografía: Estudiante colombiano de ingeniería en sistemas, 8.º semestre, 22 años.
 * Camilo Sandoval
 Biografía: Estudiante colombiano de ingeniería en sistemas, 8.º semestre, 19 años, futuro balón de oro.
 <img src="https://i.imgur.com/0ZKomMt.png">
