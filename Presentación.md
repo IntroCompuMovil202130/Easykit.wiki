@@ -11,7 +11,7 @@ Biografía: Colombiano Estudiante de ingeniería en sistemas, 8.º semestre, 21 
 
 * Juan Sebastián Ruiz
 <img src="https://i.imgur.com/IuM5KkJ.jpg">
-### Biografía: Estudiante colombiano de ingeniería de sistemas, 8.º semestre, 23 años. _**Tu mejor opción para todo.**_
+### Biografía: Estudiante colombiano de ingeniería de sistemas, 8.º semestre, 23 años. _**Tu mejor opción para todo.**_<br>
 
 * David Castillo
 Biografía: Estudiante colombiano de ingeniería en sistemas, 8.º semestre, 22 años.
