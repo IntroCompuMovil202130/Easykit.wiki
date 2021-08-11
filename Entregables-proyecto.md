@@ -5,11 +5,11 @@ Diagrama de clases
 <img src="https://i.imgur.com/9Uygs9i.png">
 
 Pantallas
-<p></p>
+<p>" "</p>
 <a href="https://www.figma.com/file/X0SpMPb4SNJ7gGUYsb43nF/EasyKit?node-id=0%3A1">
 Link de los Mockups
 </a>
-<p></p>
+<p>" "</p>
 
 <img src ="https://i.imgur.com/PaMQttg.png">
 
