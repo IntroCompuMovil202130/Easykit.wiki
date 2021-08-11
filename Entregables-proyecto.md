@@ -1,6 +1,9 @@
 Diagrama de casos de uso
 <img src="https://i.imgur.com/1AIFQeW.png">
 
+Diagrama de clases
+<img src="https://imgur.com/gH2yt8U">
+
 Pantallas
 <img src ="https://i.imgur.com/PaMQttg.png">
 
