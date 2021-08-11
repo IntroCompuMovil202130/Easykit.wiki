@@ -2,7 +2,7 @@ Diagrama de casos de uso
 <img src="https://i.imgur.com/1AIFQeW.png">
 
 Diagrama de clases
-<img src="https://imgur.com/9Uygs9i">
+<img src="https://i.imgur.com/9Uygs9i.png">
 
 Pantallas
 <img src ="https://i.imgur.com/PaMQttg.png">
