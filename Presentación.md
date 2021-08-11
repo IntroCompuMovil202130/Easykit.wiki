@@ -20,3 +20,7 @@ Biografía: Estudiante colombiano de ingeniería en sistemas, 8.º semestre, 22 
 * Camilo Sandoval
 Biografía: Estudiante colombiano de ingeniería en sistemas, 8.º semestre, 19 años, futuro balón de oro.
 <img src="https://i.imgur.com/0ZKomMt.png">
+
+Diagrama de casos de uso
+<img src="https://i.imgur.com/1AIFQeW.png">
+
