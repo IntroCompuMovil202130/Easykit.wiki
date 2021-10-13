@@ -1,5 +1,5 @@
 Diagrama de casos de uso
-<img src="https://imgur.com/eicJKmr">
+<img src="https://i.imgur.com/eicJKmr.png">
 
 Diagrama de clases
 <img src="https://i.imgur.com/9Uygs9i.png">
